@@ -1,0 +1,4 @@
+REPLACE_ME: Put your 512x512 PNG logo here named ducky-logo.png
+
+You uploaded an image in the chat — download that image and copy it here to replace this text file.
+File path in the app: assets/ducky-logo.png

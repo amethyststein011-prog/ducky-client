@@ -1,0 +1,13 @@
+:root{--accent:#ffcc00}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial;background:#05060a;color:#e6eef6;margin:0}
+#app{display:flex;flex-direction:column;height:100vh}
+.top{display:flex;align-items:center;gap:12px;padding:12px}
+.top img{width:56px;height:56px;border-radius:10px}
+.nav{display:flex;gap:6px;padding:8px 12px}
+.nav button{background:transparent;border:1px solid rgba(255,255,255,0.03);color:var(--accent);padding:8px 12px;border-radius:8px;cursor:pointer}
+.nav button.active{background:rgba(255,204,0,0.08)}
+main#view{flex:1;padding:18px;overflow:auto}
+.view{display:none}
+.view.active{display:block}
+#floating-duck{position:fixed;right:24px;bottom:24px;width:120px;height:120px;border-radius:999px;background:linear-gradient(180deg,#ffdd33,#ffb800);box-shadow:0 10px 30px rgba(255,180,0,0.18);pointer-events:none}

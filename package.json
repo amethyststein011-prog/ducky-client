@@ -1,0 +1,16 @@
+{
+  "name": "ducky-client",
+  "version": "0.1.0",
+  "description": "Ducky Client - Electron launcher + overlay (private)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "vite",
+    "package": "electron-builder --linux"
+  },
+  "keywords": [],
+  "author": "amethyststein011-prog",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
